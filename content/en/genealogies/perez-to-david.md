@@ -33,7 +33,7 @@ The women tell Naomi, {{q Ruth 4:14 | Blessed be the LORD, who has not left you 
 
 ## Context
 
-This genealogy holds surprising names. Perez was born of Judah and Tamar, a Canaanite woman who had to trick Judah into doing her justice. Salmon’s wife was Rahab, the Canaanite of Jericho. Boaz’s wife was Ruth the Moabite. The royal line of David carries foreign blood and scandalous stories, and Matthew names three of these women in Christ’s genealogy on purpose.
+This genealogy holds surprising names. Perez was born of Judah and Tamar, a widowed daughter-in-law who had to trick Judah into doing her justice. Salmon’s wife was Rahab, the Canaanite of Jericho. Boaz’s wife was Ruth the Moabite. The royal line of David carries foreign blood and scandalous stories, and Matthew names three of these women in Christ’s genealogy on purpose.
 
 ## In the Church
 
