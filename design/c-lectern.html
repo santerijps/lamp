@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup C: Lectern · Lamp</title>
+<style>
+  :root {
+    --bg: #fafafa; --fg: #141414; --muted: #575757; --hair: #d0d0d0; --soft: #ececec;
+    --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+  }
+  [data-theme="dark"] { --bg: #121212; --fg: #e8e8e8; --muted: #a3a3a3; --hair: #333333; --soft: #1d1d1d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--serif); font-size: 1.25rem; line-height: 1.7; }
+  a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  .skip { position: absolute; left: 1rem; top: -3rem; background: var(--fg); color: var(--bg); padding: 0.5rem 1rem; }
+  .skip:focus { top: 1rem; }
+  .mock-label { font: 600 0.75rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; text-align: center; padding: 0.6rem; background: var(--soft); color: var(--muted); }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.site .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 1.5rem; padding-bottom: 1.5rem; gap: 1rem; flex-wrap: wrap; }
+  .brand { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; font-size: 1.3rem; letter-spacing: 0.04em; }
+  .flame { width: 0.55rem; height: 0.9rem; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: var(--fg); display: inline-block; }
+  .tools { display: flex; gap: 1.25rem; align-items: center; font-family: var(--sans); font-size: 0.95rem; }
+  .tools a { text-decoration: none; padding: 0.35rem 0; }
+  .tools a:hover { text-decoration: underline; }
+  .theme { font: inherit; background: none; color: var(--fg); border: 1px solid var(--hair); border-radius: 999px; padding: 0.3rem 0.9rem; cursor: pointer; min-height: 2.25rem; }
+
+  .ask { text-align: center; padding: 5rem 0 2rem; }
+  .ask h1 { font-weight: normal; font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.1; margin: 0 0 2.5rem; }
+  .pills { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; max-width: 36rem; }
+  .pills a { display: inline-block; text-decoration: none; border: 1px solid var(--hair); border-radius: 999px; padding: 0.5rem 1.25rem; font-size: 1.1rem; min-height: 2.75rem; }
+  .pills a:hover { border-color: var(--fg); background: var(--fg); color: var(--bg); }
+  .verse-day { text-align: center; color: var(--muted); font-style: italic; margin: 4rem auto; max-width: 30rem; }
+  .verse-day span { display: block; font-style: normal; font-family: var(--sans); font-size: 0.85rem; margin-top: 0.4rem; letter-spacing: 0.05em; }
+
+  h2.quiet { font-family: var(--sans); font-weight: 500; font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); text-align: center; margin: 3rem 0 1.5rem; }
+  .sections { list-style: none; padding: 0; margin: 0 0 4rem; columns: 2 16rem; column-gap: 3rem; }
+  .sections li { break-inside: avoid; padding: 0.6rem 0; border-bottom: 1px solid var(--hair); display: flex; justify-content: space-between; gap: 1rem; }
+  .sections a { text-decoration: none; }
+  .sections a:hover { text-decoration: underline; }
+  .sections span { color: var(--muted); font-family: var(--sans); font-size: 0.9rem; }
+
+  /* entry */
+  .entry-head { text-align: left; padding: 3rem 0 1rem; }
+  .back { font-family: var(--sans); font-size: 0.95rem; text-decoration: none; display: inline-block; padding: 0.35rem 0; }
+  .back:hover { text-decoration: underline; }
+  .kicker { font-family: var(--sans); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-top: 2rem; }
+  .entry-head h1 { font-weight: normal; font-size: clamp(2.6rem, 7vw, 4.2rem); line-height: 1.05; margin: 0.5rem 0 1rem; }
+  .deck { color: var(--muted); font-size: 1.35rem; margin: 0; }
+  .feature { margin: 3rem 0; padding: 2.5rem 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+  .feature p { margin: 0; font-size: clamp(1.5rem, 3.5vw, 2rem); line-height: 1.4; }
+  .feature footer { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin-top: 1rem; letter-spacing: 0.05em; }
+  article h2 { font-weight: normal; font-size: 1.6rem; margin: 2.75rem 0 0.5rem; }
+  .card { border: 1px solid var(--hair); border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1.25rem; align-items: baseline; }
+  .card [lang="grc"] { font-size: 1.6rem; grid-row: span 2; }
+  .card i { color: var(--muted); font-family: var(--sans); font-style: normal; font-size: 0.9rem; }
+  .card .gloss { font-size: 1.05rem; }
+  .refs { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); border-top: 1px solid var(--hair); margin-top: 3rem; padding-top: 1rem; }
+  .next { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 3rem 0 4rem; }
+  .next a { display: block; border: 1px solid var(--hair); border-radius: 6px; padding: 1rem 1.25rem; text-decoration: none; }
+  .next a:hover { border-color: var(--fg); }
+  .next small { display: block; font-family: var(--sans); color: var(--muted); font-size: 0.85rem; }
+  .next a:last-child { text-align: right; }
+  footer.site { padding: 2rem 0 3rem; text-align: center; font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="mock-label">Mockup C · Lectern: starts from the reader's need, large and quiet type</div>
+<a href="#main" class="skip">Skip to content</a>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#"><span class="flame" aria-hidden="true"></span>Lamp</a>
+  <div class="tools">
+    <nav aria-label="Main"><a href="#">Browse</a></nav>
+    <a href="#">About</a>
+    <button class="theme" type="button" onclick="toggleTheme()">Light</button>
+  </div>
+</div></header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="ask" aria-labelledby="ask-h">
+      <h1 id="ask-h">What are you carrying today?</h1>
+      <ul class="pills">
+        <li><a href="#">Anxiety</a></li><li><a href="#">Grief</a></li><li><a href="#">Temptation</a></li><li><a href="#">Doubt</a></li><li><a href="#">Loneliness</a></li><li><a href="#">Anger</a></li><li><a href="#">Shame</a></li><li><a href="#">Weariness</a></li>
+      </ul>
+    </section>
+
+    <p class="verse-day">“Your word is a lamp to my feet, and a light for my path.” <span>Psalm 119:105 (LXX 118)</span></p>
+
+    <h2 class="quiet">Or explore</h2>
+    <ul class="sections">
+      <li><a href="#">Bible Stories</a><span>22</span></li>
+      <li><a href="#">Parables of Jesus</a><span>30</span></li>
+      <li><a href="#">Miracles of Jesus</a><span>20</span></li>
+      <li><a href="#">Theophanies &amp; Prophecies</a><span>14</span></li>
+      <li><a href="#">Types &amp; Shadows</a><span>12</span></li>
+      <li><a href="#">People of the Bible</a><span>20</span></li>
+      <li><a href="#">Genealogies</a><span>6</span></li>
+      <li><a href="#">End Times</a><span>8</span></li>
+      <li><a href="#">Wisdom</a><span>10</span></li>
+      <li><a href="#">The Way</a><span>12</span></li>
+    </ul>
+  </div>
+
+  <!-- ENTRY -->
+  <div class="mock-label">Entry page</div>
+  <div class="wrap">
+    <article>
+      <div class="entry-head">
+        <a class="back" href="#">← Parables of Jesus</a>
+        <div class="kicker">Parable · Luke 15:11–32 · 6 min</div>
+        <h1>The Prodigal Son</h1>
+        <p class="deck">A father who runs to meet the son who left him.</p>
+      </div>
+
+      <blockquote class="feature">
+        <p>“But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.”</p>
+        <footer>Luke 15:20</footer>
+      </blockquote>
+
+      <p>A younger son asks for his inheritance, leaves for a far country and spends it all. When famine comes he is reduced to feeding pigs, and there he “comes to himself.” He returns, hoping only to be a hired servant.</p>
+
+      <h2>The words</h2>
+      <div class="card">
+        <span lang="grc">ἀσώτως</span><i>asōtōs · Luke 15:13</i>
+        <span class="gloss">“without saving”: a life with nothing held back.</span>
+      </div>
+      <p>When he “came to himself,” repentance begins as a return to his true self, before he has taken a single step home.</p>
+
+      <h2>In the Church</h2>
+      <p>The Church reads this parable on one of the Sundays that prepare for Great Lent.</p>
+
+      <div class="refs">See also: <a href="#">The Lost Sheep</a> · <a href="#">Repentance</a> · <a href="#">Shame</a><br>Tags: <a href="#">repentance</a>, <a href="#">mercy</a>, <a href="#">fatherhood</a></div>
+
+      <nav class="next" aria-label="More parables">
+        <a href="#"><small>Previous</small>The Lost Coin</a>
+        <a href="#"><small>Next</small>The Unjust Steward</a>
+      </nav>
+    </article>
+  </div>
+</main>
+
+<footer class="site">Scripture quotations from the World English Bible (public domain).</footer>
+<script>
+  function toggleTheme() {
+    const r = document.documentElement, b = document.querySelector('.theme');
+    const dark = r.dataset.theme !== 'dark';
+    r.dataset.theme = dark ? 'dark' : 'light';
+    b.textContent = dark ? 'Light' : 'Dark';
+  }
+</script>
+</body>
+</html>

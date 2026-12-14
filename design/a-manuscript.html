@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup A: Manuscript · Lamp</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #111111; --muted: #4a4a4a; --rule: #d4d4d4; --soft: #f4f4f4;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  [data-theme="dark"] { --bg: #111111; --fg: #ececec; --muted: #b0b0b0; --rule: #3a3a3a; --soft: #1c1c1c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--serif); font-size: 1.1875rem; line-height: 1.65; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  .skip { position: absolute; left: 1rem; top: -3rem; background: var(--fg); color: var(--bg); padding: 0.5rem 1rem; }
+  .skip:focus { top: 1rem; }
+  .wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+  .mock-label { font: 600 0.75rem/1 system-ui, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; text-align: center; padding: 0.6rem; background: var(--soft); color: var(--muted); border-bottom: 1px solid var(--rule); }
+
+  header { text-align: center; padding: 3rem 0 1.5rem; border-bottom: 1px solid var(--rule); }
+  .brand { font-variant: small-caps; letter-spacing: 0.3em; font-size: 1.75rem; text-decoration: none; padding-left: 0.3em; }
+  nav ul { list-style: none; padding: 0; margin: 1rem 0 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-size: 1rem; }
+  nav a { text-decoration: none; display: inline-block; padding: 0.25rem 0; }
+  nav a:hover { text-decoration: underline; }
+  .theme { font: inherit; font-size: 0.95rem; background: none; color: var(--muted); border: 1px solid var(--rule); border-radius: 2px; padding: 0.25rem 0.75rem; margin-top: 1rem; cursor: pointer; min-height: 2rem; }
+
+  .epigraph { text-align: center; font-style: italic; margin: 3.5rem auto 3rem; max-width: 30rem; font-size: 1.35rem; line-height: 1.5; }
+  .epigraph cite { display: block; font-style: normal; letter-spacing: 0.04em; font-size: 0.95rem; color: var(--muted); margin-top: 0.75rem; }
+
+  h2.caps { font-weight: normal; font-variant: small-caps; letter-spacing: 0.15em; text-align: center; font-size: 1.15rem; margin: 3rem 0 1.5rem; }
+  ol.toc { list-style: none; padding: 0; margin: 0; }
+  ol.toc li { padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+  ol.toc li:last-child { border-bottom: 1px solid var(--rule); }
+  .toc-row { display: flex; align-items: baseline; gap: 0.75rem; }
+  .num { font-variant: small-caps; color: var(--muted); min-width: 2.5rem; }
+  .toc-row a { text-decoration: none; font-size: 1.25rem; }
+  .toc-row a:hover { text-decoration: underline; }
+  .leader { flex: 1; border-bottom: 1px dotted var(--muted); transform: translateY(-0.3em); }
+  .count { color: var(--muted); font-size: 0.95rem; }
+  .toc p { margin: 0.15rem 0 0 3.25rem; color: var(--muted); font-size: 1rem; }
+  .needs { text-align: center; line-height: 2.1; }
+  .needs a { margin: 0 0.4rem; }
+
+  .page-break { margin: 5rem 0 0; }
+
+  .crumbs { font-size: 0.95rem; color: var(--muted); margin: 2rem 0 0; }
+  .crumbs ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .crumbs li + li::before { content: "/"; margin-right: 0.5rem; }
+  article header.entry { text-align: center; border: 0; padding: 2.5rem 0 1rem; }
+  .kicker { font-variant: small-caps; letter-spacing: 0.12em; color: var(--muted); font-size: 1rem; }
+  h1 { font-weight: normal; font-size: 2.6rem; line-height: 1.15; margin: 0.5rem 0; }
+  .deck { font-style: italic; color: var(--muted); margin: 0; }
+  .meta { font-size: 0.9rem; color: var(--muted); margin-top: 1rem; }
+  .ornament { text-align: center; color: var(--muted); letter-spacing: 1em; margin: 2rem 0; padding-left: 1em; }
+  .dropcap::first-letter { float: left; font-size: 3.6em; line-height: 0.85; padding: 0.08em 0.1em 0 0; }
+  article h2 { font-weight: normal; font-variant: small-caps; letter-spacing: 0.12em; font-size: 1.2rem; margin: 2.5rem 0 0.75rem; }
+  blockquote { margin: 1.75rem 0; padding: 0 0 0 1.5rem; border-left: 2px solid var(--fg); font-size: 1.25rem; }
+  blockquote p { margin: 0; }
+  blockquote footer { font-variant: small-caps; letter-spacing: 0.06em; font-size: 1rem; color: var(--muted); margin-top: 0.5rem; }
+  .word { white-space: nowrap; }
+  .word [lang="grc"] { font-size: 1.05em; }
+  .word i { color: var(--muted); }
+  aside.note { font-size: 0.95rem; color: var(--muted); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.75rem 0; margin: 1.5rem 0; }
+  @media (min-width: 68rem) {
+    .has-notes { position: relative; }
+    aside.note { position: absolute; left: calc(100% + 2.5rem); width: 14rem; margin: 0; border-bottom: 0; }
+  }
+  .see-also ul { padding-left: 1.2rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; list-style: none; padding: 0; font-size: 0.95rem; }
+  .tags a::before { content: "#"; color: var(--muted); }
+  footer.site { margin-top: 4rem; padding: 2rem 0 3rem; border-top: 1px solid var(--rule); text-align: center; font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="mock-label">Mockup A · Manuscript: a classic book page</div>
+<a href="#main" class="skip">Skip to content</a>
+
+<header>
+  <a class="brand" href="#">Lamp</a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#">Sections</a></li>
+      <li><a href="#">Needs</a></li>
+      <li><a href="#">People</a></li>
+      <li><a href="#">Tags</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+  <button class="theme" type="button" onclick="toggleTheme()">Dark theme</button>
+</header>
+
+<main id="main" class="wrap">
+  <!-- HOME -->
+  <blockquote class="epigraph" style="border:0;padding:0">
+    <p>“Your word is a lamp to my feet, and a light for my path.”</p>
+    <cite>Psalm 119:105 (LXX 118)</cite>
+  </blockquote>
+
+  <h2 class="caps">Contents</h2>
+  <ol class="toc">
+    <li><div class="toc-row"><span class="num">i</span><a href="#">Bible Stories</a><span class="leader"></span><span class="count">22</span></div><p>From Creation to Pentecost, with context and commentary.</p></li>
+    <li><div class="toc-row"><span class="num">ii</span><a href="#">Parables of Jesus</a><span class="leader"></span><span class="count">30</span></div><p>What He taught, and the words He used.</p></li>
+    <li><div class="toc-row"><span class="num">iii</span><a href="#">Miracles of Jesus</a><span class="leader"></span><span class="count">20</span></div><p>Signs that reveal who He is.</p></li>
+    <li><div class="toc-row"><span class="num">iv</span><a href="#">Theophanies &amp; Prophecies</a><span class="leader"></span><span class="count">14</span></div><p>Where God shows Himself, and what was foretold.</p></li>
+    <li><div class="toc-row"><span class="num">v</span><a href="#">Types &amp; Shadows</a><span class="leader"></span><span class="count">12</span></div><p>The Old Testament pointing to Christ.</p></li>
+    <li><div class="toc-row"><span class="num">vi</span><a href="#">People of the Bible</a><span class="leader"></span><span class="count">20</span></div><p>Lives that shaped the story.</p></li>
+    <li><div class="toc-row"><span class="num">vii</span><a href="#">…and five more</a><span class="leader"></span><span class="count"></span></div><p>Genealogies, End Times, Wisdom, The Way, Needs.</p></li>
+  </ol>
+
+  <h2 class="caps">When you are carrying…</h2>
+  <p class="needs">
+    <a href="#">anxiety</a> · <a href="#">grief</a> · <a href="#">temptation</a> · <a href="#">doubt</a> · <a href="#">loneliness</a> · <a href="#">anger</a> · <a href="#">shame</a> · <a href="#">weariness</a>
+  </p>
+
+  <!-- ENTRY -->
+  <div class="page-break mock-label" style="margin-left:-1.25rem;margin-right:-1.25rem">Entry page</div>
+
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <ol><li><a href="#">Home</a></li><li><a href="#">Parables</a></li><li aria-current="page">The Prodigal Son</li></ol>
+  </nav>
+
+  <article>
+    <header class="entry">
+      <div class="kicker">Parable · Luke 15:11–32</div>
+      <h1>The Prodigal Son</h1>
+      <p class="deck">A father who runs to meet the son who left him.</p>
+      <p class="meta">6 min read · Introductory</p>
+    </header>
+    <div class="ornament" aria-hidden="true">· · ·</div>
+
+    <p class="dropcap">A younger son asks for his inheritance, leaves for a far country and spends it all. When famine comes he is reduced to feeding pigs, and there he “comes to himself.” He returns, hoping only to be a hired servant. But his father sees him far off, runs to him and restores him as a son. The elder brother refuses to join the feast.</p>
+
+    <h2>Key verses</h2>
+    <blockquote>
+      <p>“But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.”</p>
+      <footer>Luke 15:20</footer>
+    </blockquote>
+
+    <h2>The words</h2>
+    <div class="has-notes">
+      <aside class="note">Placeholder commentary: the final text will be drafted and referenced in phase 1.</aside>
+      <p>He wasted his property “with riotous living”: in Greek <span class="word"><span lang="grc">ἀσώτως</span> (<i>asōtōs</i>), “without saving,”</span> a life with nothing held back. When he “came to himself,” <span class="word"><span lang="grc">εἰς ἑαυτὸν ἐλθών</span> (<i>eis heauton elthōn</i>),</span> repentance begins as a return to his true self.</p>
+    </div>
+
+    <h2>In the Church</h2>
+    <p>The Church reads this parable on one of the Sundays that prepare for Great Lent, so the season of repentance begins with the image of the running father.</p>
+
+    <section class="see-also">
+      <h2>See also</h2>
+      <ul><li><a href="#">The Lost Sheep</a></li><li><a href="#">Repentance</a> (The Way)</li><li><a href="#">Shame</a> (Needs)</li></ul>
+    </section>
+    <ul class="tags" aria-label="Tags"><li><a href="#">repentance</a></li><li><a href="#">mercy</a></li><li><a href="#">fatherhood</a></li></ul>
+  </article>
+</main>
+
+<footer class="site"><div class="wrap">Scripture quotations from the World English Bible (public domain).</div></footer>
+
+<script>
+  function toggleTheme() {
+    const r = document.documentElement, b = document.querySelector('.theme');
+    const dark = r.dataset.theme !== 'dark';
+    r.dataset.theme = dark ? 'dark' : 'light';
+    b.textContent = dark ? 'Light theme' : 'Dark theme';
+  }
+</script>
+</body>
+</html>
