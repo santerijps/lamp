@@ -7,6 +7,7 @@ tags: [prophecy, kingdom-of-god, second-coming, ascension]
 seeAlso:
   [end-times/the-second-coming, theophanies/the-transfiguration, stories/daniel-in-the-lions-den]
 order: 90
+group: prophecies
 ---
 
 ## Summary

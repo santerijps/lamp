@@ -4,8 +4,14 @@ deck: Moses strikes the rock in the desert, and water flows for a thirsty people
 passage: [Exodus 17:1–7, 1 Corinthians 10:1–4]
 keyVerse: 1 Corinthians 10:4
 tags: [holy-spirit, baptism, eucharist, thirst, cross]
-seeAlso: [types/the-manna, stories/the-woman-at-the-well, types/the-crossing-of-the-red-sea]
+seeAlso:
+  [
+    prophecies-and-types/the-manna,
+    stories/the-woman-at-the-well,
+    prophecies-and-types/the-crossing-of-the-red-sea,
+  ]
 order: 70
+group: types
 ---
 
 ## The type

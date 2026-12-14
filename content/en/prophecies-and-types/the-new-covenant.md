@@ -4,8 +4,14 @@ deck: “I will write it in their heart.” Jeremiah’s promise of a covenant t
 passage: Jeremiah 31:31–34
 keyVerse: Jeremiah 31:33
 tags: [prophecy, covenant, forgiveness, eucharist]
-seeAlso: [theophanies/mount-sinai, types/the-passover-lamb, the-way/what-must-i-do-to-be-saved]
+seeAlso:
+  [
+    theophanies/mount-sinai,
+    prophecies-and-types/the-passover-lamb,
+    the-way/what-must-i-do-to-be-saved,
+  ]
 order: 100
+group: prophecies
 ---
 
 ## Summary

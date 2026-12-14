@@ -5,7 +5,11 @@ passage: Genesis 12:1–9
 keyVerse: Romans 4:18
 tags: [faith, promise, hospitality, patriarchs]
 seeAlso:
-  [stories/the-call-of-abraham, types/the-binding-of-isaac, theophanies/the-hospitality-of-abraham]
+  [
+    stories/the-call-of-abraham,
+    prophecies-and-types/the-binding-of-isaac,
+    theophanies/the-hospitality-of-abraham,
+  ]
 order: 10
 sources:
   - The Sunday of the Holy Forefathers, before the Nativity.

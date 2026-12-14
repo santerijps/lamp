@@ -4,7 +4,7 @@ deck: A prophet who runs from God, and a God who will not give up on anyone.
 passage: Jonah 1:1–4:11
 keyVerse: Jonah 2:2
 tags: [mercy, repentance, prophets, resurrection]
-seeAlso: [types/jonah-and-the-resurrection]
+seeAlso: [prophecies-and-types/jonah-and-the-resurrection]
 order: 130
 sources:
   - The Vesperal Divine Liturgy of Great and Holy Saturday, Old Testament readings.
@@ -30,7 +30,7 @@ Jonah’s prayer in chapter 2 is made almost entirely of phrases from the Psalms
 
 ## In the Church
 
-Christ Himself names Jonah as the sign of His own death and resurrection (see [[types/jonah-and-the-resurrection]]). The Church reads the whole book of Jonah at the Vesperal Liturgy of Holy Saturday, as she waits beside the tomb for Pascha.
+Christ Himself names Jonah as the sign of His own death and resurrection (see [[prophecies-and-types/jonah-and-the-resurrection]]). The Church reads the whole book of Jonah at the Vesperal Liturgy of Holy Saturday, as she waits beside the tomb for Pascha.
 
 ## For today
 

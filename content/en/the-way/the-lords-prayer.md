@@ -4,7 +4,7 @@ deck: "The prayer Christ gave His disciples: “Our Father in heaven.”"
 passage: Matthew 6:9–13
 keyVerse: Matthew 6:9
 tags: [prayer, forgiveness, kingdom-of-god, eucharist]
-seeAlso: [the-way/prayer, parables/the-unforgiving-servant, types/the-manna]
+seeAlso: [the-way/prayer, parables/the-unforgiving-servant, prophecies-and-types/the-manna]
 order: 30
 sources:
   - St Cyprian of Carthage, *On the Lord’s Prayer*.

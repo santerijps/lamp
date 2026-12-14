@@ -5,8 +5,13 @@ passage: Ezekiel 43:27–44:4
 keyVerse: Ezekiel 44:2
 tags: [prophecy, theotokos, temple, glory]
 seeAlso:
-  [theophanies/the-burning-bush, theophanies/the-virgin-shall-conceive, stories/the-annunciation]
+  [
+    theophanies/the-burning-bush,
+    prophecies-and-types/the-virgin-shall-conceive,
+    stories/the-annunciation,
+  ]
 order: 80
+group: prophecies
 sources:
   - Vespers readings for the feasts of the Theotokos (her Nativity, Entrance into the Temple and Dormition).
 ---

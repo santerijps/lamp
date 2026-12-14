@@ -2,7 +2,7 @@ import type { Locale } from "../../site.config.ts";
 import { blocks, excerptText, passage, type Verse } from "../bible/text.ts";
 import { verseBlock } from "../content/markup.ts";
 import type { Entry, Page, SiteContent } from "../content/load.ts";
-import { SECTION_IDS, type SectionId } from "../content/sections.ts";
+import { SECTION_GROUPS, SECTION_IDS, type SectionId } from "../content/sections.ts";
 import { t } from "../i18n/index.ts";
 import { html, raw, type Raw } from "./html.ts";
 import { entryPath, href, sectionPath, tagPath } from "./urls.ts";
@@ -104,12 +104,28 @@ function entryList(c: SiteContent, entries: Entry[], showSection = false): Raw {
 export function sectionPage(c: SiteContent, id: SectionId): Raw {
   const s = t(c.locale);
   const entries = c.bySection.get(id) ?? [];
+  const groups = SECTION_GROUPS[id];
+  const body = !entries.length
+    ? html`<p>${s.section.empty}</p>`
+    : groups
+      ? groups.map((g) => {
+          const label = s.sections[id].groups?.[g] ?? { title: g, description: "" };
+          return html`<section class="entry-group" aria-labelledby="group-${g}">
+            <h2 id="group-${g}">${label.title}</h2>
+            ${label.description ? html`<p class="group-deck">${label.description}</p>` : ""}
+            ${entryList(
+              c,
+              entries.filter((e) => e.group === g),
+            )}
+          </section>`;
+        })
+      : entryList(c, entries);
   return html`<div class="wrap">
     <header class="page-head">
       <h1>${s.sections[id].title}</h1>
       <p class="deck">${s.sections[id].description}</p>
     </header>
-    ${entries.length ? entryList(c, entries) : html`<p>${s.section.empty}</p>`}
+    ${body}
   </div>`;
 }
 

@@ -4,8 +4,9 @@ deck: A mysterious king-priest brings out bread and wine and blesses Abraham.
 passage: [Genesis 14:17–20, Psalm 110:4, Hebrews 7:1–3]
 keyVerse: Psalm 110:4
 tags: [priesthood, eucharist, christ]
-seeAlso: [stories/the-call-of-abraham, types/the-passover-lamb]
+seeAlso: [stories/the-call-of-abraham, prophecies-and-types/the-passover-lamb]
 order: 10
+group: types
 ---
 
 ## The type

@@ -7,7 +7,7 @@ tags: [martyrs, forgiveness, courage, deacons]
 seeAlso:
   [
     people/paul,
-    theophanies/the-son-of-man-and-the-ancient-of-days,
+    prophecies-and-types/the-son-of-man-and-the-ancient-of-days,
     parables/the-unforgiving-servant,
   ]
 order: 160

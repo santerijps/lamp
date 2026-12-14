@@ -4,7 +4,7 @@ deck: The weeping prophet, called as a child, who could not keep silent and saw 
 passage: Jeremiah 1:4–10
 keyVerse: Jeremiah 1:5
 tags: [prophets, calling, suffering, hope, grief]
-seeAlso: [theophanies/the-new-covenant, needs/grief]
+seeAlso: [prophecies-and-types/the-new-covenant, needs/grief]
 order: 60
 sources:
   - Commemorated on 1 May.

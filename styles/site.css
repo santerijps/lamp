@@ -338,6 +338,21 @@ main:focus {
   margin: 0.2rem 0 0;
   color: var(--muted);
 }
+.entry-group h2 {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 2.5rem 0 0.25rem;
+}
+.entry-group .group-deck {
+  color: var(--muted);
+  margin: 0;
+}
+.entry-group .entry-list {
+  margin-bottom: 2rem;
+}
 .browse-list h2 {
   margin: 0;
   font-weight: 400;

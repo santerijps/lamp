@@ -4,7 +4,12 @@ deck: Buried with Christ and raised with Him, and clothed in Christ.
 passage: Romans 6:1–11
 keyVerse: Galatians 3:27
 tags: [baptism, sacraments, new-birth, holy-spirit]
-seeAlso: [theophanies/the-baptism-of-christ, types/the-crossing-of-the-red-sea, people/nicodemus]
+seeAlso:
+  [
+    theophanies/the-baptism-of-christ,
+    prophecies-and-types/the-crossing-of-the-red-sea,
+    people/nicodemus,
+  ]
 order: 100
 sources:
   - The Orthodox Service of Holy Baptism and Chrismation.

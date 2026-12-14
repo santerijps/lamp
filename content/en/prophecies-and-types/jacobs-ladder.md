@@ -4,8 +4,9 @@ deck: A stairway between earth and heaven, and the angels of God going up and do
 passage: Genesis 28:10–17
 keyVerse: Genesis 28:12
 tags: [theotokos, incarnation, prayer, angels]
-seeAlso: [theophanies/the-closed-gate, stories/the-annunciation]
+seeAlso: [prophecies-and-types/the-closed-gate, stories/the-annunciation]
 order: 30
+group: types
 sources:
   - Vespers readings for the feasts of the Theotokos.
   - The Akathist Hymn to the Theotokos.

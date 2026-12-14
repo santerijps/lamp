@@ -4,8 +4,9 @@ deck: "A sign given to a faithless king: a child called Immanuel, “God with us
 passage: [Isaiah 7:10–16, Isaiah 9:6–7]
 keyVerse: Isaiah 7:14
 tags: [prophecy, incarnation, theotokos, nativity]
-seeAlso: [stories/the-annunciation, stories/the-nativity, theophanies/bethlehem-ephrathah]
+seeAlso: [stories/the-annunciation, stories/the-nativity, prophecies-and-types/bethlehem-ephrathah]
 order: 60
+group: prophecies
 sources:
   - Vespers readings for the Nativity of Christ.
 ---

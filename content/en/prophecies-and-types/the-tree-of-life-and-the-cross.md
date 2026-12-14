@@ -4,8 +4,10 @@ deck: The tree in the middle of the garden, the tree on Golgotha, and the tree i
 passage: [Genesis 2:9, Genesis 3:22–24, Revelation 22:1–2]
 keyVerse: Revelation 22:2
 tags: [cross, paradise, healing, exaltation-of-the-cross]
-seeAlso: [types/adam-and-christ, types/the-bronze-serpent, stories/the-fall]
+seeAlso:
+  [prophecies-and-types/adam-and-christ, prophecies-and-types/the-bronze-serpent, stories/the-fall]
 order: 6
+group: types
 sources:
   - The Feast of the Exaltation of the Holy Cross, 14 September.
 ---

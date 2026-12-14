@@ -4,7 +4,8 @@ deck: Not an escape from the body, but its transformation. “Death is swallowed
 passage: 1 Corinthians 15:35–58
 keyVerse: 1 Corinthians 15:42–43
 tags: [resurrection, hope, body, death, pascha]
-seeAlso: [stories/the-resurrection, end-times/death-and-what-follows, types/adam-and-christ]
+seeAlso:
+  [stories/the-resurrection, end-times/death-and-what-follows, prophecies-and-types/adam-and-christ]
 order: 40
 sources:
   - The Nicene-Constantinopolitan Creed (“I look for the resurrection of the dead”).

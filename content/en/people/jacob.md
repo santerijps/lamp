@@ -5,7 +5,11 @@ passage: Genesis 32:22–32
 keyVerse: Genesis 32:28
 tags: [patriarchs, struggle, prayer, transformation]
 seeAlso:
-  [types/jacobs-ladder, genealogies/the-twelve-sons-of-jacob, stories/joseph-and-his-brothers]
+  [
+    prophecies-and-types/jacobs-ladder,
+    genealogies/the-twelve-sons-of-jacob,
+    stories/joseph-and-his-brothers,
+  ]
 order: 20
 ---
 

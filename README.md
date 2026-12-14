@@ -2,7 +2,7 @@
 
 _Scripture for what you are carrying today._
 
-Lamp is a static website of Bible stories, parables, miracles, theophanies and prophecies, types and shadows, people, genealogies, end times, wisdom, the Christian life and needs, written from an Eastern Orthodox perspective.
+Lamp is a static website of Bible stories, parables, miracles, theophanies, prophecies and types, people, genealogies, end times, wisdom, the Christian life and needs, written from an Eastern Orthodox perspective.
 
 - **Scripture:** World English Bible British Edition (WEBBE), public domain, in `data/webbe/`. The verse text is `eng-webbe_vpl.txt`. `paragraphs.txt` records where the translators' paragraphs and poetry lines begin. It was generated from the WEBBE USFM edition (`eng-webbe_usfm.zip` from eBible.org) with `bun run scripts/paragraphs.ts <extracted folder>`.
 - **Build:** a small TypeScript static-site generator run by [Bun](https://bun.sh). No server, no client framework, one small optional script for the theme toggle.
@@ -32,7 +32,7 @@ Environment variables for `build`:
 
 Each entry is a Markdown file in `content/<locale>/<section>/<slug>.md`. The file name becomes the URL: `content/en/parables/the-prodigal-son.md` is served at `/parables/the-prodigal-son/`.
 
-Sections: `stories`, `parables`, `miracles`, `theophanies`, `types`, `people`, `genealogies`, `end-times`, `wisdom`, `the-way`, `needs`. Static pages such as About live in `content/<locale>/pages/`.
+Sections: `stories`, `parables`, `miracles`, `theophanies`, `prophecies-and-types`, `people`, `genealogies`, `end-times`, `wisdom`, `the-way`, `needs`. Static pages such as About live in `content/<locale>/pages/`.
 
 ### Frontmatter
 
@@ -44,7 +44,8 @@ passage: Luke 15:11–32 # main passage(s); readers can expand the full text
 keyVerse: Luke 15:20 # one verse (or short range), shown large at the top
 tags: [repentance, mercy] # lowercase-kebab-case
 seeAlso: [parables/the-good-samaritan] # other entries, by section/slug
-order: 20 # position within the section
+order: 20 # position within the section (or within its group)
+group: types # only in prophecies-and-types: prophecies or types
 sources: # Fathers, services and other references (Markdown allowed)
   - St Athanasius the Great, *On the Incarnation*, 54.
 ---

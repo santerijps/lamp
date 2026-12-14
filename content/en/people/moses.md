@@ -4,7 +4,7 @@ deck: The reluctant prophet who spoke with God face to face.
 passage: Exodus 3:1–12
 keyVerse: Numbers 12:3
 tags: [prophets, law, humility, exodus]
-seeAlso: [theophanies/the-burning-bush, types/the-passover-lamb]
+seeAlso: [theophanies/the-burning-bush, prophecies-and-types/the-passover-lamb]
 order: 30
 sources:
   - St Gregory of Nyssa, *The Life of Moses*.
@@ -20,7 +20,7 @@ He confronted Pharaoh, led the people through the Red Sea, received the Law on M
 ## Key moments
 
 - **The burning bush.** God reveals His name and sends him (Exodus 3).
-- **The Passover and the Red Sea.** Israel is freed from Egypt (Exodus 12–14). See [[types/the-passover-lamb]].
+- **The Passover and the Red Sea.** Israel is freed from Egypt (Exodus 12–14). See [[prophecies-and-types/the-passover-lamb]].
 - **Sinai.** He receives the Ten Commandments and enters the cloud where God is (Exodus 19–20, 24).
 - **Intercession.** When Israel worships the golden calf, he offers his own life for theirs (Exodus 32:31–32).
 - **The Transfiguration.** Centuries later he appears with Elijah, speaking with the transfigured Christ (Matthew 17:1–8).

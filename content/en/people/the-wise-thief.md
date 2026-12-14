@@ -7,7 +7,7 @@ tags: [repentance, salvation, paradise, prayer, holy-week]
 seeAlso:
   [
     people/judas-iscariot,
-    types/the-tree-of-life-and-the-cross,
+    prophecies-and-types/the-tree-of-life-and-the-cross,
     parables/the-labourers-in-the-vineyard,
   ]
 order: 150

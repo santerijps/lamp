@@ -4,8 +4,14 @@ deck: “God will provide himself the lamb.” A father, an only son, wood on hi
 passage: Genesis 22:1–19
 keyVerse: Genesis 22:8
 tags: [sacrifice, faith, cross, holy-saturday]
-seeAlso: [types/the-passover-lamb, stories/the-call-of-abraham, theophanies/the-suffering-servant]
+seeAlso:
+  [
+    prophecies-and-types/the-passover-lamb,
+    stories/the-call-of-abraham,
+    prophecies-and-types/the-suffering-servant,
+  ]
 order: 20
+group: types
 sources:
   - Vespers of Holy Saturday (reading Genesis 22:1–18).
 ---

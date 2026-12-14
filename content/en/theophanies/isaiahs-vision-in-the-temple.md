@@ -4,7 +4,7 @@ deck: “Holy, holy, holy.” A burning coal touches the prophet’s lips.
 passage: Isaiah 6:1–8
 keyVerse: Isaiah 6:3
 tags: [holiness, worship, calling, eucharist, forgiveness]
-seeAlso: [theophanies/the-burning-bush, theophanies/the-suffering-servant]
+seeAlso: [theophanies/the-burning-bush, prophecies-and-types/the-suffering-servant]
 order: 50
 sources:
   - The Divine Liturgy of St John Chrysostom (the Anaphora and the prayer after Communion).

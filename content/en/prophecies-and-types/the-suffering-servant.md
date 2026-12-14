@@ -4,8 +4,9 @@ deck: Isaiah’s portrait of One who is wounded for others.
 passage: Isaiah 52:13–53:12
 keyVerse: Isaiah 53:5
 tags: [prophecy, passion, cross, holy-week]
-seeAlso: [types/the-passover-lamb, people/peter]
+seeAlso: [prophecies-and-types/the-passover-lamb, people/peter]
 order: 75
+group: prophecies
 sources:
   - The Royal Hours of Great and Holy Friday, Old Testament readings.
 ---

@@ -5,8 +5,13 @@ passage: [Numbers 21:4–9, John 3:14–15]
 keyVerse: John 3:14–15
 tags: [cross, healing, faith, salvation]
 seeAlso:
-  [types/the-tree-of-life-and-the-cross, stories/the-fall, the-way/what-must-i-do-to-be-saved]
+  [
+    prophecies-and-types/the-tree-of-life-and-the-cross,
+    stories/the-fall,
+    the-way/what-must-i-do-to-be-saved,
+  ]
 order: 80
+group: types
 sources:
   - The Sunday before the Exaltation of the Cross, Gospel reading John 3:13–17.
 ---

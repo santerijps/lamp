@@ -5,7 +5,12 @@ passage: Revelation 21:1–22:5
 keyVerse: Revelation 21:5
 tags: [hope, creation, new-jerusalem, joy]
 seeAlso:
-  [stories/creation, types/the-tree-of-life-and-the-cross, end-times/heaven-and-hell, needs/grief]
+  [
+    stories/creation,
+    prophecies-and-types/the-tree-of-life-and-the-cross,
+    end-times/heaven-and-hell,
+    needs/grief,
+  ]
 order: 70
 ---
 

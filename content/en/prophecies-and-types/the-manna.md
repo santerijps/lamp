@@ -4,8 +4,14 @@ deck: Bread from heaven every morning, enough for each day.
 passage: [Exodus 16:1–35, John 6:30–51]
 keyVerse: John 6:51
 tags: [eucharist, provision, trust, theotokos]
-seeAlso: [miracles/the-feeding-of-the-five-thousand, types/the-ark-of-the-covenant, needs/anxiety]
+seeAlso:
+  [
+    miracles/the-feeding-of-the-five-thousand,
+    prophecies-and-types/the-ark-of-the-covenant,
+    needs/anxiety,
+  ]
 order: 60
+group: types
 ---
 
 ## The type

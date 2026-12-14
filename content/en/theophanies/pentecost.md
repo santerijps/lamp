@@ -5,7 +5,11 @@ passage: Acts 2:1–21
 keyVerse: Acts 2:4
 tags: [holy-spirit, church, trinity, unity, pentecost]
 seeAlso:
-  [stories/the-tower-of-babel, theophanies/the-hospitality-of-abraham, theophanies/the-new-covenant]
+  [
+    stories/the-tower-of-babel,
+    theophanies/the-hospitality-of-abraham,
+    prophecies-and-types/the-new-covenant,
+  ]
 order: 130
 sources:
   - The Feast of Pentecost (Trinity Sunday), fifty days after Pascha.

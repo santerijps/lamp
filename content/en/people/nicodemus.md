@@ -4,7 +4,12 @@ deck: A teacher of Israel who came to Jesus by night, and came back in daylight 
 passage: John 3:1–21
 keyVerse: John 3:3
 tags: [new-birth, baptism, courage, seeking]
-seeAlso: [types/the-bronze-serpent, the-way/what-must-i-do-to-be-saved, stories/the-resurrection]
+seeAlso:
+  [
+    prophecies-and-types/the-bronze-serpent,
+    the-way/what-must-i-do-to-be-saved,
+    stories/the-resurrection,
+  ]
 order: 100
 sources:
   - The Sunday of the Myrrh-bearing Women, which also honours Joseph of Arimathea and Nicodemus.

@@ -4,7 +4,8 @@ deck: Four mothers, twelve sons, a quarrelling family, and the twelve tribes of 
 passage: [Genesis 35:22–26, Genesis 49:1–28]
 keyVerse: Genesis 49:10
 tags: [genealogy, israel, prophecy, apostles]
-seeAlso: [stories/joseph-and-his-brothers, types/jacobs-ladder, genealogies/perez-to-david]
+seeAlso:
+  [stories/joseph-and-his-brothers, prophecies-and-types/jacobs-ladder, genealogies/perez-to-david]
 order: 40
 ---
 

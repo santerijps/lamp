@@ -4,8 +4,10 @@ deck: The smallest of the clans of Judah, and a ruler whose origins are from of 
 passage: Micah 5:2–5
 keyVerse: Micah 5:2
 tags: [prophecy, nativity, humility, shepherd]
-seeAlso: [stories/the-nativity, theophanies/the-virgin-shall-conceive, stories/david-and-goliath]
+seeAlso:
+  [stories/the-nativity, prophecies-and-types/the-virgin-shall-conceive, stories/david-and-goliath]
 order: 70
+group: prophecies
 sources:
   - Vespers readings for the Nativity of Christ.
 ---

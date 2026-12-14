@@ -4,7 +4,8 @@ deck: The waters rise, an ark carries a family through, and a rainbow seals a pr
 passage: Genesis 6:5–9:17
 keyVerse: Genesis 9:13
 tags: [judgment, covenant, baptism, salvation]
-seeAlso: [genealogies/adam-to-noah, stories/the-tower-of-babel, types/the-passover-lamb]
+seeAlso:
+  [genealogies/adam-to-noah, stories/the-tower-of-babel, prophecies-and-types/the-passover-lamb]
 order: 40
 ---
 

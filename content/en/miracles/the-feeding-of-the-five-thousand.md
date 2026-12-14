@@ -4,7 +4,12 @@ deck: Five loaves, two fish, a crowd of thousands, and twelve baskets left over.
 passage: John 6:1–14
 keyVerse: John 6:11
 tags: [eucharist, provision, thanksgiving]
-seeAlso: [miracles/walking-on-the-water, types/the-passover-lamb, miracles/the-wedding-at-cana]
+seeAlso:
+  [
+    miracles/walking-on-the-water,
+    prophecies-and-types/the-passover-lamb,
+    miracles/the-wedding-at-cana,
+  ]
 order: 110
 sources:
   - The Eighth Sunday of Matthew, Gospel reading Matthew 14:14–22 (Matthew’s account).

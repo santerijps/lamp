@@ -4,7 +4,8 @@ deck: “Leave your country.” An old man sets out, not knowing where he is goi
 passage: [Genesis 12:1–9, Genesis 15:1–6]
 keyVerse: Genesis 15:6
 tags: [faith, calling, covenant, promise]
-seeAlso: [stories/the-tower-of-babel, types/the-passover-lamb, genealogies/matthew-and-luke]
+seeAlso:
+  [stories/the-tower-of-babel, prophecies-and-types/the-passover-lamb, genealogies/matthew-and-luke]
 order: 60
 sources:
   - The Sunday of the Holy Forefathers, before the Nativity.

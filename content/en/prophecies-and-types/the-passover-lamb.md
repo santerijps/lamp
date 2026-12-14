@@ -4,8 +4,9 @@ deck: The lamb whose blood saved Israel, and the Lamb of God.
 passage: Exodus 12:1–14
 keyVerse: John 1:29
 tags: [pascha, cross, eucharist, holy-week]
-seeAlso: [theophanies/the-suffering-servant, stories/creation]
+seeAlso: [prophecies-and-types/the-suffering-servant, stories/creation]
 order: 40
+group: types
 sources:
   - Melito of Sardis, *On Pascha*.
   - St John Chrysostom, *Catechetical Homily* (read at Paschal Matins).

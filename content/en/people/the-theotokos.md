@@ -7,8 +7,8 @@ tags: [theotokos, obedience, humility, prayer]
 seeAlso:
   [
     stories/the-annunciation,
-    types/the-ark-of-the-covenant,
-    theophanies/the-closed-gate,
+    prophecies-and-types/the-ark-of-the-covenant,
+    prophecies-and-types/the-closed-gate,
     miracles/the-wedding-at-cana,
   ]
 order: 70

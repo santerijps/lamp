@@ -6,6 +6,7 @@ keyVerse: Matthew 12:40
 tags: [resurrection, prophets, pascha]
 seeAlso: [stories/jonah, miracles/the-raising-of-lazarus]
 order: 100
+group: types
 sources:
   - The Paschal Canon of St John of Damascus, Ode 6.
 ---

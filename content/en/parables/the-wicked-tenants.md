@@ -4,7 +4,7 @@ deck: The owner sends his son, and the tenants kill him.
 passage: Matthew 21:33–46
 keyVerse: Matthew 21:42
 tags: [prophecy, cross, judgment]
-seeAlso: [theophanies/the-suffering-servant, parables/the-wedding-feast]
+seeAlso: [prophecies-and-types/the-suffering-servant, parables/the-wedding-feast]
 order: 120
 sources:
   - The Thirteenth Sunday of Matthew, Gospel reading Matthew 21:33–42.

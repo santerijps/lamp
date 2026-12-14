@@ -4,8 +4,10 @@ deck: The gold-covered chest where God’s presence rested, and a young mother w
 passage: [Exodus 25:10–22, 2 Samuel 6:1–16, Luke 1:39–56]
 keyVerse: Luke 1:43
 tags: [theotokos, presence, temple, holiness]
-seeAlso: [theophanies/the-closed-gate, types/the-manna, stories/the-annunciation]
+seeAlso:
+  [prophecies-and-types/the-closed-gate, prophecies-and-types/the-manna, stories/the-annunciation]
 order: 90
+group: types
 sources:
   - The Feast of the Entrance of the Theotokos into the Temple, 21 November.
 ---

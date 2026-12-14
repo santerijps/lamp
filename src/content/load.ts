@@ -4,7 +4,7 @@ import type { Locale } from "../../site.config.ts";
 import { passage } from "../bible/text.ts";
 import { entryPath, href } from "../render/urls.ts";
 import { renderMarkup, type MarkupContext } from "./markup.ts";
-import { SECTION_IDS, isSectionId, type SectionId } from "./sections.ts";
+import { SECTION_GROUPS, SECTION_IDS, isSectionId, type SectionId } from "./sections.ts";
 
 export const CONTENT_DIR = join(import.meta.dir, "../../content");
 
@@ -22,6 +22,8 @@ export interface Entry {
   tags: string[];
   seeAlso: string[];
   order: number;
+  /** Sub-heading within the section, for sections listed in SECTION_GROUPS. */
+  group: string;
   sources: string[];
   html: string;
   /** seeAlso plus entries that link here, without duplicates. */
@@ -71,6 +73,7 @@ const KNOWN_KEYS = new Set([
   "tags",
   "seeAlso",
   "order",
+  "group",
   "sources",
 ]);
 const TAG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -126,6 +129,7 @@ export function loadContent(locale: Locale): SiteContent {
         tags: list(data.tags),
         seeAlso: list(data.seeAlso),
         order: typeof data.order === "number" ? data.order : 1000,
+        group: typeof data.group === "string" ? data.group : "",
         sources: list(data.sources),
         html: "",
         related: [],
@@ -133,6 +137,10 @@ export function loadContent(locale: Locale): SiteContent {
       if (!entry.title) errors.push(`${file}: missing title`);
       if (!entry.deck) errors.push(`${file}: missing deck`);
       if (!entry.keyVerse) errors.push(`${file}: keyVerse must be a single reference`);
+      const groups = SECTION_GROUPS[section];
+      if (groups && !groups.includes(entry.group))
+        errors.push(`${file}: group must be one of ${groups.join(", ")}`);
+      if (!groups && entry.group) errors.push(`${file}: section "${section}" has no groups`);
       if (!TAG.test(slug)) errors.push(`${file}: file name must be lowercase-kebab-case`);
       for (const tag of entry.tags)
         if (!TAG.test(tag)) errors.push(`${file}: tag "${tag}" must be lowercase-kebab-case`);

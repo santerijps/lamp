@@ -4,7 +4,7 @@ deck: God speaks, and a world that was empty becomes good.
 passage: Genesis 1:1–2:3
 keyVerse: Genesis 1:1
 tags: [creation, beginnings, goodness]
-seeAlso: [types/jonah-and-the-resurrection, genealogies/adam-to-noah]
+seeAlso: [prophecies-and-types/jonah-and-the-resurrection, genealogies/adam-to-noah]
 order: 10
 sources:
   - St Basil the Great, *Hexaemeron* (Homilies on the Six Days of Creation), Homily 1.

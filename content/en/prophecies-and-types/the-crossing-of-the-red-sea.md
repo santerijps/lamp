@@ -4,8 +4,9 @@ deck: The waters part, Israel walks through on dry ground, and slavery is left b
 passage: Exodus 14:10–15:1
 keyVerse: Exodus 14:13
 tags: [baptism, salvation, fear, pascha, holy-saturday]
-seeAlso: [types/the-passover-lamb, people/moses, theophanies/the-baptism-of-christ]
+seeAlso: [prophecies-and-types/the-passover-lamb, people/moses, theophanies/the-baptism-of-christ]
 order: 50
+group: types
 sources:
   - Vespers of Holy Saturday (reading Exodus 13:20–15:19).
   - The First Ode of the Canon at Matins (the Song of Moses).

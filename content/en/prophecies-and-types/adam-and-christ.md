@@ -6,6 +6,7 @@ keyVerse: 1 Corinthians 15:22
 tags: [resurrection, salvation, sin, holy-saturday]
 seeAlso: [stories/creation, stories/the-fall, stories/the-resurrection]
 order: 4
+group: types
 sources:
   - The icon of the Resurrection (the Descent into Hades).
   - St Irenaeus of Lyons, *Against Heresies*, III.18 and III.22 (on “recapitulation”).

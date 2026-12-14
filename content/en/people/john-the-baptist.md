@@ -4,7 +4,7 @@ deck: "The Forerunner, a voice crying in the wilderness: “He must increase, bu
 passage: Luke 3:1–18
 keyVerse: John 3:30
 tags: [prophets, repentance, humility, fasting]
-seeAlso: [theophanies/the-baptism-of-christ, people/elijah, types/the-passover-lamb]
+seeAlso: [theophanies/the-baptism-of-christ, people/elijah, prophecies-and-types/the-passover-lamb]
 order: 80
 sources:
   - Feasts of St John the Forerunner, including his Nativity (24 June), Beheading (29 August) and Synaxis (7 January).

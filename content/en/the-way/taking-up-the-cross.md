@@ -4,7 +4,12 @@ deck: “Let him deny himself, take up his cross, and follow me.” Losing life 
 passage: Matthew 16:24–28
 keyVerse: Matthew 16:24
 tags: [cross, discipleship, self-denial, suffering]
-seeAlso: [types/the-tree-of-life-and-the-cross, types/the-bronze-serpent, wisdom/patience]
+seeAlso:
+  [
+    prophecies-and-types/the-tree-of-life-and-the-cross,
+    prophecies-and-types/the-bronze-serpent,
+    wisdom/patience,
+  ]
 order: 120
 sources:
   - The Sunday of the Holy Cross (Third Sunday of Great Lent), Gospel reading Mark 8:34–9:1.

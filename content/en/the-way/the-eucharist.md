@@ -8,8 +8,8 @@ seeAlso:
   [
     miracles/the-feeding-of-the-five-thousand,
     stories/the-road-to-emmaus,
-    types/melchizedek,
-    types/the-manna,
+    prophecies-and-types/melchizedek,
+    prophecies-and-types/the-manna,
   ]
 order: 110
 sources:

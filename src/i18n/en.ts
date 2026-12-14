@@ -3,6 +3,8 @@ import type { SectionId } from "../content/sections.ts";
 export interface SectionStrings {
   title: string;
   description: string;
+  /** Sub-heading titles and descriptions, keyed by the ids in SECTION_GROUPS. */
+  groups?: Record<string, { title: string; description: string }>;
 }
 
 export interface Strings {
@@ -116,13 +118,25 @@ export const en: Strings = {
         "Signs that reveal who He is: healings, nature miracles and raisings from the dead.",
     },
     theophanies: {
-      title: "Theophanies & Prophecies",
-      description: "Where God shows Himself, and what the prophets foretold of Christ.",
-    },
-    types: {
-      title: "Types & Shadows",
+      title: "Theophanies",
       description:
-        "Old Testament people, events and objects that point forward to Christ and the Church.",
+        "Where God shows Himself: from the burning bush and Sinai to the Jordan, Tabor and Pentecost.",
+    },
+    "prophecies-and-types": {
+      title: "Prophecies & Types",
+      description:
+        "Christ foreshadowed in the Old Testament, in the prophets’ words and in people, events and objects.",
+      groups: {
+        prophecies: {
+          title: "Prophecies",
+          description: "Spoken: what the prophets foretold of Christ.",
+        },
+        types: {
+          title: "Types & Shadows",
+          description:
+            "Shown: people, events and objects that point forward to Christ and the Church.",
+        },
+      },
     },
     people: {
       title: "People of the Bible",

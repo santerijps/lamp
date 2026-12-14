@@ -5,7 +5,11 @@ passage: [Matthew 28:1–10, John 20:1–18]
 keyVerse: Matthew 28:6
 tags: [resurrection, pascha, joy, death, myrrh-bearers]
 seeAlso:
-  [types/jonah-and-the-resurrection, miracles/the-raising-of-lazarus, stories/the-road-to-emmaus]
+  [
+    prophecies-and-types/jonah-and-the-resurrection,
+    miracles/the-raising-of-lazarus,
+    stories/the-road-to-emmaus,
+  ]
 order: 210
 sources:
   - Paschal Troparion, “Christ is risen from the dead.”
