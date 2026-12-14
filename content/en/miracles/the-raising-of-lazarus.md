@@ -5,7 +5,7 @@ passage: John 11:1–45
 keyVerse: John 11:25
 tags: [resurrection, grief, death, friendship]
 seeAlso: [needs/grief, miracles/the-wedding-at-cana]
-order: 90
+order: 200
 sources:
   - St Leo the Great, *Letter 28* (the *Tome*), 4.
   - The services of Lazarus Saturday.
