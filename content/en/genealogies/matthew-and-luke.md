@@ -7,7 +7,7 @@ passage:
 keyVerse: Matthew 1:1
 tags: [genealogy, incarnation, nativity]
 seeAlso: [genealogies/adam-to-noah]
-order: 50
+order: 60
 sources:
   - Eusebius of Caesarea, *Church History*, 1.7, preserving Julius Africanus’ *Letter to Aristides*.
   - The Sunday before the Nativity (the Sunday of the Holy Fathers), Gospel reading Matthew 1:1–25.

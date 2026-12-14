@@ -5,7 +5,7 @@ passage: Matthew 12:38–41
 keyVerse: Matthew 12:40
 tags: [resurrection, prophets, pascha]
 seeAlso: [stories/jonah, miracles/the-raising-of-lazarus]
-order: 70
+order: 100
 sources:
   - The Paschal Canon of St John of Damascus, Ode 6.
 ---

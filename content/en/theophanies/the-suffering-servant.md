@@ -5,7 +5,7 @@ passage: Isaiah 52:13–53:12
 keyVerse: Isaiah 53:5
 tags: [prophecy, passion, cross, holy-week]
 seeAlso: [types/the-passover-lamb, people/peter]
-order: 60
+order: 75
 sources:
   - The Royal Hours of Great and Holy Friday, Old Testament readings.
 ---
