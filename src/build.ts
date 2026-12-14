@@ -1,4 +1,12 @@
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, join } from "node:path";
 import { site, type Locale } from "../site.config.ts";
 import { loadContent, type SiteContent } from "./content/load.ts";
@@ -77,7 +85,12 @@ export interface BuildResult {
 }
 
 export function build(out = DIST): BuildResult {
-  rmSync(out, { recursive: true, force: true });
+  // Empty the folder rather than deleting it: on Windows a running dev server keeps it locked.
+  if (existsSync(out)) {
+    for (const name of readdirSync(out)) {
+      rmSync(join(out, name), { recursive: true, force: true, maxRetries: 5, retryDelay: 50 });
+    }
+  }
   mkdirSync(join(out, "assets/fonts"), { recursive: true });
 
   const cssVersion = buildCss(out);

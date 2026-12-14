@@ -5,7 +5,7 @@ passage: Luke 10:25–37
 keyVerse: Luke 10:33
 tags: [mercy, love, neighbour]
 seeAlso: [parables/the-prodigal-son]
-order: 30
+order: 190
 sources:
   - Origen, *Homilies on Luke*, 34.
   - St Augustine of Hippo, *Questions on the Gospels*, 2.19.

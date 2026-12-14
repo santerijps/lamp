@@ -5,7 +5,7 @@ passage: Luke 15:11–32
 keyVerse: Luke 15:20
 tags: [repentance, mercy, forgiveness, shame]
 seeAlso: [parables/the-good-samaritan, the-way/what-must-i-do-to-be-saved, needs/shame]
-order: 20
+order: 260
 sources:
   - The Lenten Triodion, Sunday of the Prodigal Son.
 ---
