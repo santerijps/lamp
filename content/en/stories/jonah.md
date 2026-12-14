@@ -5,7 +5,7 @@ passage: Jonah 1:1–4:11
 keyVerse: Jonah 2:2
 tags: [mercy, repentance, prophets, resurrection]
 seeAlso: [types/jonah-and-the-resurrection]
-order: 90
+order: 130
 sources:
   - The Vesperal Divine Liturgy of Great and Holy Saturday, Old Testament readings.
 ---
