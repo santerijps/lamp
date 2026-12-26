@@ -24,6 +24,7 @@ import {
   tagPage,
   tagsPage,
 } from "./render/pages.ts";
+import { entryData, homeData, llmsTxt } from "./render/seo.ts";
 import { entryPath, href, localePrefix, sectionPath, tagPath } from "./render/urls.ts";
 import { DARK, LIGHT, paletteCss } from "./theme.ts";
 
@@ -106,23 +107,33 @@ export function build(out = DIST): BuildResult {
     errors.push(...c.errors);
     const s = t(locale);
     const prefix = localePrefix(locale);
-    const page = (path: string, body: Raw, title?: string, description?: string) => {
+    const page = (path: string, body: Raw, title?: string, description?: string, data?: object) => {
       write(
         out,
         `${prefix}${path}index.html`,
-        layout({ locale, path, body, title, description, cssVersion }),
+        layout({ locale, path, body, title, description, data, cssVersion }),
       );
       pages.push(href(locale, path));
     };
 
     try {
-      page("", homePage(c));
+      page("", homePage(c), undefined, undefined, homeData(locale));
       page("browse/", browsePage(c), s.browse.title, s.browse.intro);
       page("tags/", tagsPage(c), s.tags.title, s.tags.intro);
       for (const id of SECTION_IDS)
         page(sectionPath(id), sectionPage(c, id), s.sections[id].title, s.sections[id].description);
-      for (const tag of c.tags.keys()) page(tagPath(tag), tagPage(c, tag), s.tags.tagged(tag));
-      for (const e of c.entries) page(entryPath(e.id), entryPage(c, e), e.title, e.deck);
+      for (const [tag, entries] of c.tags)
+        page(
+          tagPath(tag),
+          tagPage(c, tag),
+          s.tags.tagged(tag),
+          s.tags.description(
+            tag,
+            entries.map((e) => e.title),
+          ),
+        );
+      for (const e of c.entries)
+        page(entryPath(e.id), entryPage(c, e), e.title, e.deck, entryData(locale, e));
       for (const p of c.pages.values()) page(`${p.slug}/`, staticPage(p), p.title, p.description);
       write(
         out,
@@ -132,9 +143,11 @@ export function build(out = DIST): BuildResult {
           path: "404.html",
           body: notFoundPage(locale),
           title: s.notFound.title,
+          noindex: true,
           cssVersion,
         }),
       );
+      if (site.url) write(out, `${prefix}llms.txt`, llmsTxt(c));
     } catch (e) {
       errors.push((e as Error).message);
     }

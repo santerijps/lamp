@@ -11,17 +11,27 @@ export interface LayoutOptions {
   /** Page path relative to the locale root, used for the canonical link. */
   path: string;
   body: Raw;
+  /** Structured data, only written when the site's address is known. */
+  data?: object;
+  /** Keeps the page out of search results. */
+  noindex?: boolean;
   cssVersion: string;
 }
 
 /** Runs before first paint so a saved theme choice never flashes. */
 const THEME_INIT = `(function(){try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}})();`;
 
+/** "<" is escaped so that no text can close the script element. */
+const jsonLd = (data: object): Raw =>
+  raw(
+    `<script type="application/ld+json">${JSON.stringify(data).replaceAll("<", "\\u003c")}</script>`,
+  );
+
 export function layout(o: LayoutOptions): string {
   const s = t(o.locale);
   const title = o.title ? `${o.title} · ${site.name}` : `${site.name}: ${s.tagline}`;
   const description = o.description || s.description;
-  const canonical = site.url ? `${site.url}${href(o.locale, o.path)}` : "";
+  const canonical = site.url && !o.noindex ? `${site.url}${href(o.locale, o.path)}` : "";
 
   return (
     "<!doctype html>\n" +
@@ -31,7 +41,19 @@ export function layout(o: LayoutOptions): string {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>${title}</title>
         <meta name="description" content="${description}" />
-        ${canonical ? html`<link rel="canonical" href="${canonical}" />` : ""}
+        ${o.noindex ? html`<meta name="robots" content="noindex" />` : ""}
+        ${
+          canonical
+            ? html`<link rel="canonical" href="${canonical}" />
+                <meta property="og:url" content="${canonical}" />`
+            : ""
+        }
+        <meta property="og:type" content="${o.path === "" ? "website" : "article"}" />
+        <meta property="og:site_name" content="${site.name}" />
+        <meta property="og:title" content="${o.title ?? title}" />
+        <meta property="og:description" content="${description}" />
+        <meta name="twitter:card" content="summary" />
+        ${canonical && o.data ? jsonLd(o.data) : ""}
         <meta name="color-scheme" content="light dark" />
         <link rel="icon" href="${asset("icon.svg")}" type="image/svg+xml" />
         <script>

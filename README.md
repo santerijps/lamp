@@ -22,7 +22,7 @@ Lamp is a static website of Bible stories, parables, miracles, theophanies, prop
 Environment variables for `build`:
 
 - `BASE_PATH`: the path the site is served from, e.g. `/lamp/` for a GitHub Pages project site. Defaults to `/`.
-- `SITE_URL`: the origin, e.g. `https://example.github.io`. Enables canonical links, `sitemap.xml` and `robots.txt`.
+- `SITE_URL`: the origin, e.g. `https://example.github.io`. Enables canonical links, structured data, `sitemap.xml`, `robots.txt` and `llms.txt`.
 
 ## Deploying to GitHub Pages
 

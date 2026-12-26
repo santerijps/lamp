@@ -27,6 +27,8 @@ export interface Strings {
     title: string;
     intro: string;
     tagged: (tag: string) => string;
+    /** For search results; `titles` are the entries with the tag. */
+    description: (tag: string, titles: string[]) => string;
     count: (n: number) => string;
   };
   entry: {
@@ -75,6 +77,11 @@ export const en: Strings = {
     title: "Topics",
     intro: "Themes that run through the entries.",
     tagged: (tag) => `Topic: ${tag}`,
+    description: (tag, titles) => {
+      const shown = titles.slice(0, 4).join(", ");
+      const more = titles.length > 4 ? " and more" : "";
+      return `What Scripture says on the topic “${tag}”: ${shown}${more}.`;
+    },
     count: (n) => (n === 1 ? "1 entry" : `${n} entries`),
   },
   entry: {
